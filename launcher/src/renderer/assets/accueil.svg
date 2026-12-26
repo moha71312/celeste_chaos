@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="ciel" x1="0" x2="1">
+      <stop offset="0" stop-color="#dff4ff"/>
+      <stop offset="0.48" stop-color="#102a52"/>
+      <stop offset="0.52" stop-color="#090816"/>
+      <stop offset="1" stop-color="#2a0b32"/>
+    </linearGradient>
+    <radialGradient id="soleil">
+      <stop offset="0" stop-color="#fff8c9"/>
+      <stop offset="0.65" stop-color="#ffd77a"/>
+      <stop offset="1" stop-color="#ffd77a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="eclipse">
+      <stop offset="0" stop-color="#09050d"/>
+      <stop offset="0.72" stop-color="#09050d"/>
+      <stop offset="0.78" stop-color="#ff5470"/>
+      <stop offset="1" stop-color="#9b4dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#ciel)"/>
+  <circle cx="265" cy="180" r="150" fill="url(#soleil)"/>
+  <circle cx="265" cy="180" r="72" fill="#fff4c2"/>
+  <circle cx="935" cy="180" r="150" fill="url(#eclipse)"/>
+  <circle cx="935" cy="180" r="72" fill="#09050d"/>
+  <path d="M0 460 L180 280 L330 430 L480 250 L650 460 Z" fill="#d9edff" opacity="0.75"/>
+  <path d="M550 460 L730 260 L860 410 L1010 230 L1200 460 Z" fill="#160c24"/>
+  <path d="M0 500 Q250 420 500 500 T1000 500 T1500 500 V675 H0 Z" fill="#0b1730" opacity="0.9"/>
+  <path d="M600 0 V675" stroke="#e7bd68" stroke-width="3" opacity="0.65"/>
+  <g fill="#f7d88a" opacity="0.8">
+    <circle cx="110" cy="90" r="3"/><circle cx="390" cy="120" r="4"/><circle cx="520" cy="70" r="3"/>
+    <circle cx="760" cy="110" r="3"/><circle cx="1080" cy="80" r="4"/><circle cx="1130" cy="280" r="3"/>
+  </g>
+</svg>

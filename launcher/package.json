@@ -1,0 +1,27 @@
+{
+  "name": "celeste-et-chaos-launcher",
+  "version": "1.0.0",
+  "description": "Launcher Windows pour Cobblemon : Céleste et Chaos",
+  "main": "dist/main/main.js",
+  "author": "Céleste et Chaos",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-renderer.mjs",
+    "start": "npm run build && electron .",
+    "dev": "npm run start",
+    "dist": "npm run build && electron-builder --win nsis",
+    "test": "npm run build && node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "minimatch": "11.0.27",
+    "semver": "7.8.6",
+    "tar": "8.2.1"
+  }
+}

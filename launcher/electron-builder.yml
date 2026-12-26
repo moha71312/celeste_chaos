@@ -1,0 +1,21 @@
+appId: fr.celestechaos.launcher
+productName: Céleste et Chaos
+directories:
+  output: release
+files:
+  - dist/**/*
+  - manifest.json
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  script: build/installer.nsi
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  packElevateHelper: false
+  warningsAsErrors: false
+toolsets:
+  nsis: "1.2.1"
