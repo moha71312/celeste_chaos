@@ -1,0 +1,67 @@
+{
+  "manifestVersion": 1,
+  "launcherVersion": "1.0.0",
+  "minecraftVersion": "1.21.1",
+  "fabricLoaderVersion": "0.20.1",
+  "javaVersion": 21,
+  "manifestUrl": "",
+  "discordUrl": "https://discord.com/",
+  "mods": [
+    {
+      "id": "cobblemon",
+      "name": "Cobblemon",
+      "version": "1.8.4",
+      "fileName": "Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "size": 139966403,
+      "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978"
+    },
+    {
+      "id": "fabric-api",
+      "name": "Fabric API",
+      "version": "0.116.19",
+      "fileName": "fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "size": 2453994,
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
+    },
+    {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "version": "21.1.81",
+      "fileName": "bookshelf-fabric-1.21.1-21.1.81.jar",
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/kpkjWpa5/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "size": 330355,
+      "sha256": "df2dd3a3e75f2dbf56baf9bdb6cc0007f9c0efb0f2b2067f047ddf98ea1b49d8"
+    },
+    {
+      "id": "prickle",
+      "name": "Prickle",
+      "version": "21.1.11",
+      "fileName": "prickle-fabric-1.21.1-21.1.11.jar",
+      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/Ef7P6Rb7/prickle-fabric-1.21.1-21.1.11.jar",
+      "size": 87229,
+      "sha256": "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f"
+    }
+  ],
+  "news": [
+    {
+      "id": "bienvenue",
+      "title": "Bienvenue dans Céleste et Chaos",
+      "image": "accueil.svg",
+      "text": "Ton launcher est prêt. Clique sur JOUER pour vérifier les mods et ouvrir Minecraft."
+    },
+    {
+      "id": "aurelia",
+      "title": "Le village d’Aurelia",
+      "image": "aurelia.svg",
+      "text": "Découvre le village, ses arènes et les huit shoguns dans l’écran Univers."
+    },
+    {
+      "id": "legendaires",
+      "title": "Les légendaires Seitenko et Matenko",
+      "image": "legendaires.svg",
+      "text": "Deux forces opposées : le Céleste et le Chaos se répondent dans ton monde."
+    }
+  ]
+}

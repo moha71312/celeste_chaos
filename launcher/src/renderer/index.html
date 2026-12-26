@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Céleste et Chaos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="petals" class="petals" aria-hidden="true"></div>
+    <header class="topbar">
+      <img class="logo" src="assets/logo.png" alt="Cobblemon : Céleste et Chaos" />
+      <button id="music-toggle" class="secondary" type="button">🔊 Musique</button>
+    </header>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button type="button" data-screen="home" class="active">Accueil</button>
+      <button type="button" data-screen="news">Nouveautés</button>
+      <button type="button" data-screen="world">Univers</button>
+      <button type="button" data-screen="settings">Réglages</button>
+      <button type="button" data-screen="help">Aide</button>
+    </nav>
+    <main>
+      <section id="screen-home" class="screen">
+        <div class="hero">
+          <p class="kicker">CÉLESTE <span>⚔</span> CHAOS</p>
+          <h1>Ton aventure t’attend.</h1>
+          <p id="home-status" class="status">Vérification…</p>
+          <button id="play-button" class="play" type="button">JOUER</button>
+          <progress id="progress" max="100" value="0"></progress>
+          <p id="progress-detail" class="detail"></p>
+          <p id="home-version" class="version">Version installée : —</p>
+        </div>
+      </section>
+      <section id="screen-news" class="screen" hidden>
+        <h1>Nouveautés</h1>
+        <p class="intro">Les dernières notes sont lues en ligne quand Internet est disponible.</p>
+        <div id="news-list" class="news-list"></div>
+      </section>
+      <section id="screen-world" class="screen" hidden>
+        <h1>Univers</h1>
+        <p class="intro">Explore un monde coupé en deux.</p>
+        <div class="world-grid">
+          <article class="card">
+            <img src="assets/aurelia.svg" alt="Illustration provisoire du village d’Aurelia" />
+            <h2>Le village d’Aurelia</h2>
+            <p>Trouve ton chemin entre les maisons et les lanternes.</p>
+          </article>
+          <article class="card">
+            <img src="assets/arene.svg" alt="Illustration provisoire d’une arène" />
+            <h2>Les arènes</h2>
+            <p>Affronte tes adversaires dans les arènes du Céleste et du Chaos.</p>
+          </article>
+          <article class="card">
+            <img src="assets/shogun.svg" alt="Illustration provisoire d’un shogun" />
+            <h2>Les 8 shoguns</h2>
+            <p>Huit shoguns gardent les passages du monde.</p>
+          </article>
+          <article class="card celeste-card">
+            <img src="assets/legendaires.svg" alt="Illustration provisoire des légendaires" />
+            <h2>Seitenko · Céleste</h2>
+            <p>La lumière, le soleil et le bleu ciel.</p>
+          </article>
+          <article class="card chaos-card">
+            <img src="assets/legendaires.svg" alt="Illustration provisoire des légendaires" />
+            <h2>Matenko · Chaos</h2>
+            <p>L’éclipse, le violet et le rouge sombre.</p>
+          </article>
+        </div>
+      </section>
+      <section id="screen-settings" class="screen" hidden>
+        <h1>Réglages</h1>
+        <form id="settings-form" class="panel form-grid">
+          <label>
+            Mémoire conseillée : 6 Go
+            <select id="setting-memory">
+              <option value="4096">4 Go</option>
+              <option value="6144">6 Go</option>
+              <option value="8192">8 Go</option>
+              <option value="12288">12 Go</option>
+            </select>
+          </label>
+          <label>
+            Largeur de fenêtre
+            <input id="setting-width" type="number" min="1000" max="1920" />
+          </label>
+          <label>
+            Hauteur de fenêtre
+            <input id="setting-height" type="number" min="700" max="1080" />
+          </label>
+          <label class="full">
+            Dossier du jeu
+            <input id="setting-game-dir" type="text" readonly />
+          </label>
+          <label class="full">
+            Adresse du manifest en ligne
+            <input id="setting-manifest" type="url" placeholder="https://…/manifest.json" />
+          </label>
+          <label class="full">
+            Adresse de ton Discord
+            <input id="setting-discord" type="url" placeholder="https://discord.gg/…" />
+          </label>
+          <div class="full actions">
+            <button type="submit" class="primary">Enregistrer</button>
+            <button id="repair-button" type="button" class="secondary">Réparer</button>
+            <button id="screenshots-button" type="button" class="secondary">Ouvrir les captures</button>
+          </div>
+        </form>
+      </section>
+      <section id="screen-help" class="screen" hidden>
+        <h1>Aide</h1>
+        <div class="panel help-panel">
+          <p>Si quelque chose ne marche pas, copie le dernier rapport et envoie-le sur Discord.</p>
+          <div class="actions">
+            <button id="copy-error-button" type="button" class="primary">Copier le dernier rapport</button>
+            <button id="discord-button" type="button" class="secondary">Rejoins mon Discord</button>
+          </div>
+          <p id="help-message" class="help-message"></p>
+        </div>
+      </section>
+    </main>
+    <footer>Projet de fan non officiel, non affilié à Nintendo, The Pokémon Company, Mojang ou Microsoft.</footer>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script src="renderer.js"></script>
+  </body>
+</html>
