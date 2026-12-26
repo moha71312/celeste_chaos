@@ -1,5 +1,7 @@
 # Céleste et Chaos — launcher Windows
 
+![Aperçu de l’écran d’accueil](docs/apercu-accueil.png)
+
 Launcher Electron + TypeScript pour Minecraft Java 1.21.1, Fabric Loader 0.20.1 et Java 21.
 
 ## Démarrage rapide
